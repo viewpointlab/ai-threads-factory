@@ -1,1 +1,125 @@
-{"updated_at": null, "seen": {}}
+{
+ "updated_at": "2026-12-31T11:57:01+09:00",
+ "seen": {
+  "hn:51120884": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "drafted",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "date": "2026-12-31"
+  },
+  "hn:51110228": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "How Claude Code's compaction changed and what it means for your context",
+   "date": "2026-12-30"
+  },
+  "hn:51104927": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "date": "2026-12-30"
+  },
+  "hn:51120843": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "date": "2026-12-31"
+  },
+  "hn:51121955": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "date": "2026-12-31"
+  },
+  "hn:51123786": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "drafted",
+   "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+   "date": "2026-12-31"
+  },
+  "hn:51098915": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "I built 18 apps and have no idea what to do with them",
+   "date": "2026-12-29"
+  },
+  "hn:51105481": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "date": "2026-12-30"
+  },
+  "hn:51119725": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Ask HN: How has your attention span changed in 2026?",
+   "date": "2026-12-31"
+  },
+  "hn:51109091": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Show HN: Proofsheet – open-source agentic video editing",
+   "date": "2026-12-30"
+  },
+  "hn:51088098": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "date": "2026-12-28"
+  },
+  "hn:51081948": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Ask HN: How are you spending your 2x Claude usage?",
+   "date": "2026-12-28"
+  },
+  "hn:51093831": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+   "date": "2026-12-29"
+  },
+  "hn:51077548": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+   "date": "2026-12-28"
+  },
+  "hn:51078188": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "drafted",
+   "title": "What Are the New Claude Usage Limits, and When Do They Sabotage Your Work?",
+   "date": "2026-12-28"
+  },
+  "hn:51078967": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "My framework for AI-free game dev",
+   "date": "2026-12-28"
+  },
+  "hn:51081027": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What does your local LLM setup look like?",
+   "date": "2026-12-28"
+  },
+  "hn:51083345": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "I'm Exhausted",
+   "date": "2026-12-28"
+  },
+  "hn:51073954": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What software is made by humans?",
+   "date": "2026-12-27"
+  },
+  "hn:51062875": {
+   "ts": "2026-12-31T11:56:39+09:00",
+   "status": "skipped",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "date": "2026-12-27"
+  }
+ }
+}
