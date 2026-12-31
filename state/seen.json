@@ -1,6 +1,126 @@
 {
- "updated_at": "2026-12-31T11:57:01+09:00",
+ "updated_at": "2027-01-01T08:09:36+09:00",
  "seen": {
+  "hn:51129875": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "California outlaws free AI tools that won't tag your pictures",
+   "date": "2026-12-31"
+  },
+  "hn:51128612": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Request Your Claude Data",
+   "date": "2026-12-31"
+  },
+  "hn:51130170": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Claude Sift Beacon Evidence",
+   "date": "2026-12-31"
+  },
+  "hn:51133672": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "date": "2027-01-01"
+  },
+  "hn:51134890": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Claude Sift Beacon Evidence",
+   "date": "2027-01-01"
+  },
+  "hn:51112813": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "ChatGPT is not your friend",
+   "date": "2026-12-30"
+  },
+  "hn:51131787": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Performance Prompts",
+   "date": "2026-12-31"
+  },
+  "hn:51130327": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "date": "2026-12-31"
+  },
+  "hn:51132673": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "drafted",
+   "title": "Unrequested \"safety\" changes by Claude",
+   "date": "2026-12-31"
+  },
+  "hn:51136429": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "date": "2027-01-01"
+  },
+  "hn:51068182": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+   "date": "2026-12-27"
+  },
+  "hn:51069669": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Ask HN: How Would AI Smell?",
+   "date": "2026-12-27"
+  },
+  "hn:51089024": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What are your low/no AI side projects?",
+   "date": "2026-12-29"
+  },
+  "hn:51073077": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "drafted",
+   "title": "Show HN: FitCheck – estimate which local AI models your GPU can run",
+   "date": "2026-12-27"
+  },
+  "hn:51089748": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "drafted",
+   "title": "Show HN: I built an MCP that finds jobs before Google and LinkedIn",
+   "date": "2026-12-29"
+  },
+  "hn:51086720": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "date": "2026-12-28"
+  },
+  "hn:51095463": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Show HN: Callgeist – move your Artifacts out of Claude",
+   "date": "2026-12-29"
+  },
+  "hn:51076993": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+   "date": "2026-12-28"
+  },
+  "hn:51103500": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+   "date": "2026-12-29"
+  },
+  "hn:51073598": {
+   "ts": "2027-01-01T08:06:12+09:00",
+   "status": "skipped",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "date": "2026-12-27"
+  },
   "hn:51120884": {
    "ts": "2026-12-31T11:56:39+09:00",
    "status": "drafted",
