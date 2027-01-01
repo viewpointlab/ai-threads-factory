@@ -1,6 +1,126 @@
 {
- "updated_at": "2027-01-01T08:09:36+09:00",
+ "updated_at": "2027-01-02T08:06:21+09:00",
  "seen": {
+  "hn:51145835": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "date": "2027-01-01"
+  },
+  "hn:51140488": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "date": "2027-01-01"
+  },
+  "hn:51147014": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "date": "2027-01-01"
+  },
+  "hn:51139409": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "date": "2027-01-01"
+  },
+  "hn:51146566": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "date": "2027-01-01"
+  },
+  "hn:51145950": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "drafted",
+   "title": "Show HN: Porthog – See what's running on your localhost ports",
+   "date": "2027-01-01"
+  },
+  "hn:51128503": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What personal tool did you build with coding agents in 2026?",
+   "date": "2026-12-31"
+  },
+  "hn:51149689": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Curio: \"only controlled by the parent,\" except anyone could add a prompt",
+   "date": "2027-01-02"
+  },
+  "hn:51143884": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "date": "2027-01-01"
+  },
+  "hn:51136885": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "date": "2027-01-01"
+  },
+  "hn:51139296": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "My grandfather had to steal the kind of know-how AI hands me",
+   "date": "2027-01-01"
+  },
+  "hn:51139671": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "drafted",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "date": "2027-01-01"
+  },
+  "hn:51086381": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Show HN: Charter – open-source AI agents builder, alternative to Dify",
+   "date": "2026-12-28"
+  },
+  "hn:51148351": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Tell HN: What you call \"AI writing\" we used to just call \"business writing\"",
+   "date": "2027-01-02"
+  },
+  "hn:51146328": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "date": "2027-01-01"
+  },
+  "hn:51143616": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "date": "2027-01-01"
+  },
+  "hn:51093486": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+   "date": "2026-12-29"
+  },
+  "hn:51094216": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "AI is becoming a second brain at the expense of your first one",
+   "date": "2026-12-29"
+  },
+  "hn:51140704": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "drafted",
+   "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "date": "2027-01-01"
+  },
+  "hn:51141341": {
+   "ts": "2027-01-02T08:04:33+09:00",
+   "status": "skipped",
+   "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+   "date": "2027-01-01"
+  },
   "hn:51129875": {
    "ts": "2027-01-01T08:06:12+09:00",
    "status": "skipped",
